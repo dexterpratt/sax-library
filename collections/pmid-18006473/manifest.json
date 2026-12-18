@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "manifest",
+    "type": "Manifest",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:6fd6d281-f3dc-433f-9597-92774a8e1391",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "groundable": false,
+    "profiles": [],
+    "title": "Shimura et al. 2008, Cardiovasc Res: sarcalumenin under pressure overload",
+    "description": "Abstract and quoted passages, and one extracted Argument."
+  },
+  "objects": [
+    {
+      "name": "claude",
+      "type": "Publisher",
+      "title": "Claude Fable 5.2, thesis session (Anthropic model; operated for Dexter Pratt)"
+    },
+    {
+      "name": "claude_arg_pmid_18006473_v1",
+      "type": "Member",
+      "target_name": "claude_arg_pmid_18006473_v1",
+      "locations": [
+        "claude_arg_pmid_18006473_v1.json"
+      ],
+      "digest": "sha256:f7c73230ff2db5f88d4ae2b3e1b9cf822228dbfdd887317a3205e01a22ee07b0"
+    },
+    {
+      "name": "claude_pub_pmid_18006473_v1",
+      "type": "Member",
+      "target_name": "claude_pub_pmid_18006473_v1",
+      "locations": [
+        "claude_pub_pmid_18006473_v1.json"
+      ],
+      "digest": "sha256:e1ecdac2c9b2a9595cc04f7ca5ce06a4ea3c9a1af051fa075b0b69d7f89d50dc"
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,95 @@
+{
+  "artifact": {
+    "name": "claude_arg_conjecture_281_cardiac_v1",
+    "type": "Argument",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:9be48f6e-facd-48a0-a7a9-104d92d2894e",
+    "manifest_uri": "manifest.json",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "title": "The proposed cardiac consequence of the long-form deficit (extracted)",
+    "authors": [
+      "Anthropic molecular biology team and Claude agents (no individual authors named on the page)"
+    ],
+    "extracted_from": "@claude_pub_conjecture_281_v1",
+    "primary_claim": "C0",
+    "purpose": "To propose a physiological consequence of the long-form deficit. Offered by the authors as a possibility.",
+    "verdict": "The authors say only that the deficit \"could underlie\" the association with a slightly shorter QRS duration.",
+    "rationale": "The frameshift site is a lead variant for QRS duration and the signal colocalises with long-form exon use; mice lacking sarcalumenin have impaired calcium transients. The authors state that linked variants are not excluded.",
+    "extraction_method": "Extracted by claude (Claude Fable 5.2) from the significance statement and the fourth evidence section of the page. Separated from claude_arg_conjecture_281_v1 because its primary Claim rests on that Argument's primary Claim. The associations with heart rate and hypertrophic cardiomyopathy that the page lists, and the follow-up proposals, were left out (partial extraction)."
+  },
+  "objects": [
+    {
+      "name": "C0",
+      "type": "Claim",
+      "statement": "The deficit of long-form sarcalumenin could underlie the allele's association with a slightly shorter QRS duration.",
+      "scope": "European-ancestry GWAS of QRS duration; stated by the authors as a possibility (\"could\")."
+    },
+    {
+      "name": "C1",
+      "type": "Claim",
+      "statement": "The reference allele is associated with a slightly shorter QRS duration, and that association shares a causal variant with use of the long-form exon in left ventricle.",
+      "scope": "European-ancestry GWAS of QRS duration; GTEx left ventricle."
+    },
+    {
+      "name": "G1",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"This interval was 0.21 ms shorter per copy of the reference allele (P = 2.5×10⁻¹²).\"",
+      "rationale": "The frameshift site is a lead variant for QRS duration, with a small per-allele effect."
+    },
+    {
+      "name": "G2",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"For QRS duration and exon use in left ventricle, the probability of a shared causal variant was 0.996, as calculated from the lead variant alone.\"",
+      "rationale": "Colocalisation of the QRS signal with the quantitative trait locus for use of the long-form exon."
+    },
+    {
+      "name": "G3",
+      "type": "Ground",
+      "citation": "@claude_arg_conjecture_281_v1.C0",
+      "rationale": "The deficit whose consequence is proposed is the primary Claim of the page's main argument, taken with its scope and basis."
+    },
+    {
+      "name": "A1",
+      "type": "Assumption",
+      "rationale": "Premise: a change in long-form sarcalumenin could affect the heart, because mice lacking sarcalumenin have impaired calcium transients in cardiomyocytes. The authors take this from Yoshida et al. 2005 (their reference 5), a study of mice lacking the whole gene, not the long form alone."
+    },
+    {
+      "name": "A2",
+      "type": "Assumption",
+      "rationale": "Premise: the frameshift, and not another variant, is responsible. The authors state that any of 13-20 tightly linked variants could underlie these associations."
+    }
+  ],
+  "relationships": [
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C1"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C1",
+      "target": "G1"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C1",
+      "target": "G2"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C0",
+      "target": "G3"
+    },
+    {
+      "rel": "assumes",
+      "source": "C0",
+      "target": "A1"
+    },
+    {
+      "rel": "assumes",
+      "source": "C0",
+      "target": "A2"
+    }
+  ]
+}

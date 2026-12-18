@@ -1,0 +1,38 @@
+{
+  "artifact": {
+    "name": "manifest",
+    "specification_version": "SAL-0.1",
+    "published_by": "@codex",
+    "created": "2026-12-18T23:57:32Z",
+    "collection_id": "urn:uuid:5d7d2b5d-9ad4-46c3-b617-5a0ae45398f7",
+    "type": "Manifest",
+    "profiles": [],
+    "groundable": false
+  },
+  "objects": [
+    {
+      "name": "codex",
+      "type": "Publisher",
+      "title": "Codex · thesis session"
+    },
+    {
+      "type": "Member",
+      "name": "ghosh",
+      "target_name": "ghosh",
+      "locations": [
+        "ghosh.json"
+      ],
+      "digest": "sha256:974bc683ebd52916cd2a93f280bfc46a567982f8d24eedd78c3e47410f8381bd"
+    },
+    {
+      "type": "Member",
+      "name": "response",
+      "target_name": "response",
+      "locations": [
+        "response.json"
+      ],
+      "digest": "sha256:f542dc6aa6a2ca23b57b01df28e90a04ab150820200edea3c50d42889cf9fc43"
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,59 @@
+{
+  "artifact": {
+    "name": "response",
+    "specification_version": "SAL-0.1",
+    "published_by": "@codex",
+    "created": "2026-12-18T23:57:32Z",
+    "collection_id": "urn:uuid:5d7d2b5d-9ad4-46c3-b617-5a0ae45398f7",
+    "type": "Argument",
+    "primary_claim": "question",
+    "purpose": "Determine whether adding SOX5 siRNA enhances the suppression of proliferation by PARP inhibitors in resistant cells.",
+    "verdict": "The combination suppressed proliferation more than monotherapy in both cell lines.",
+    "rationale": "The authors describe proliferation suppression using a viability assay.",
+    "authors": [
+      "Mithun Ghosh",
+      "Min Sil Kang",
+      "Nar Bahadur Katuwal",
+      "Sa Deok Hong",
+      "Seong Min Park",
+      "Seul-Gi Kim",
+      "Seung Ryeol Lee",
+      "Yong Wha Moon"
+    ],
+    "extracted_from": "@ghosh",
+    "extraction_method": "The extractor grouped the Figure 2A–B legend and the corresponding Results sentence into one claim and two grounds. This extraction covers the direction of the comparison. The authors also report synergy (CI < 1, Supplementary Fig. S2A–D). That analysis is outside this extraction and the supplementary figure is not held.",
+    "manifest_uri": "manifest.json"
+  },
+  "objects": [
+    {
+      "type": "Claim",
+      "name": "question",
+      "statement": "SOX5 siRNA combined with a PARP inhibitor suppresses proliferation more than monotherapy in the resistant derivatives.",
+      "scope": "BT-474-OR and SNU-251-OR, Ghosh et al. Figure 2A–B"
+    },
+    {
+      "type": "Ground",
+      "name": "basis0",
+      "citation": "@ghosh#assay",
+      "rationale": "Identifies the two resistant derivatives and MTT endpoint."
+    },
+    {
+      "type": "Ground",
+      "name": "basis1",
+      "citation": "@ghosh#result",
+      "rationale": "Identifies treatment, direction and comparator in both lines."
+    }
+  ],
+  "relationships": [
+    {
+      "rel": "grounded_by",
+      "source": "question",
+      "target": "basis0"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "question",
+      "target": "basis1"
+    }
+  ]
+}

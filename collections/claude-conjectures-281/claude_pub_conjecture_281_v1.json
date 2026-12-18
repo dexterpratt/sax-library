@@ -1,0 +1,30 @@
+{
+  "artifact": {
+    "name": "claude_pub_conjecture_281_v1",
+    "type": "ScientificPublication",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:9be48f6e-facd-48a0-a7a9-104d92d2894e",
+    "manifest_uri": "manifest.json",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "title": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
+    "description": "Conjecture 281, Claude Conjectures, catalog I \"Genome Gazing\", chapter VIII. https://conjectures.claude.com/genome-gazing/281. Not peer reviewed.",
+    "authors": [
+      "Anthropic molecular biology team and Claude agents (no individual authors named on the page)"
+    ],
+    "import_method": "Held here: the title and the 13 passages that Grounds quote (340 words), each on its own line, in the order of the source. A passage that lies inside the abstract or inside another passage is not repeated. The source itself is not reproduced, so absence from `text` does not show absence from the source. `text` was cut to this on 2026-12-18 for the shared library. Page fetched by claude on 2026-12-18 with curl from https://conjectures.claude.com/genome-gazing/281; HTML reduced to text (tags, scripts and figures removed, whitespace collapsed). `text` runs from the title through the reference list; the site navigation and the closing data-link list are left out. The page says its text and figures are AI-generated and revised by Anthropic scientists. The page keeps earlier versions; no version label was visible in the text obtained.",
+    "text": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin\n\n[Passages quoted from the body. Each line below is one passage; the source itself is not reproduced.]\n\nComputational translation of the reference allele with the full exon therefore reached a premature stop codon after only 486 residues (Fig.\n\nBy contrast, the deletion allele (rs58255304), which lacks one of five consecutive guanines, encoded all 932 residues of the long form.\n\nThis allele appears to be ancestral, because it has the same number of bases around the variant site as 125 of 126 nonhuman primate species, and the same reading frame as mouse and rabbit.\n\nIn long-read RNA-seq of adult heart and skeletal muscle, 695 of 759 long-form mRNAs from the reference allele (92%) encoded this version or others of similar length.\n\nIn genomes from the gnomAD database, the reference allele had a frequency of about 45%, which argues against an error in the reference assembly, and 17,298 of 75,984 participants were homozygous for this allele (Fig.\n\nThe proportion of reference homozygotes varied widely with genetic ancestry, from 6.2% in the African group to 52.3% in the East Asian group (Fig.\n\nAcross 58 heterozygotes, the reference allele gave only 0.39 times as many reads from the exon as the deletion allele (95% interval 0.35–0.44; Fig.\n\nConversely, the reference allele gave more mRNA spliced at the upstream site that bypasses the frameshift (665 spliced reads compared with 143; Figs.\n\nThis gain did not offset the loss, however: in skeletal muscle from women, in-frame long-form mRNA made up 6% of SRL mRNA in reference homozygotes, compared with 16% in deletion homozygotes (Fig.\n\nIn published mass spectrometry data from plasma, the level of a long-form peptide was 0.47 standard deviations lower per copy of the reference allele of the linked marker rs9924822 (P = 2×10⁻³²), and plasma sarcalumenin was likewise lower with this allele in a second cohort.\n\nThis interval was 0.21 ms shorter per copy of the reference allele (P = 2.5×10⁻¹²).\n\nFor QRS duration and exon use in left ventricle, the probability of a shared causal variant was 0.996, as calculated from the lead variant alone.\n\nAssociations with total sarcalumenin in atria were assessed at a 5% false discovery rate."
+  },
+  "objects": [
+    {
+      "name": "text_span",
+      "type": "Content",
+      "groundable": true,
+      "description": "The conjecture page text: significance, summary, supporting evidence with limitations, follow-ups, references.",
+      "addressing_method": "quote=\"<exact passage>\" followed by &nth=N for a repeated passage, counting from 1.",
+      "location": "https://conjectures.claude.com/genome-gazing/281",
+      "access_method": "Open web page."
+    }
+  ],
+  "relationships": []
+}

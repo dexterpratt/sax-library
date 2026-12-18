@@ -1,0 +1,60 @@
+{
+  "artifact": {
+    "name": "ghosh",
+    "specification_version": "SAL-0.1",
+    "published_by": "@codex",
+    "created": "2026-12-18T23:57:32Z",
+    "collection_id": "urn:uuid:5d7d2b5d-9ad4-46c3-b617-5a0ae45398f7",
+    "type": "ScientificPublication",
+    "title": "SOX5 inhibition overcomes PARP inhibitor resistance in BRCA-mutated breast and ovarian cancer.",
+    "authors": [
+      "Mithun Ghosh",
+      "Min Sil Kang",
+      "Nar Bahadur Katuwal",
+      "Sa Deok Hong",
+      "Seong Min Park",
+      "Seul-Gi Kim",
+      "Seung Ryeol Lee",
+      "Yong Wha Moon"
+    ],
+    "text": "PMID 40274769 · PMC12022250 · https://doi.org/10.1038/s41419-025-07660-7",
+    "import_method": "PMC efetch JATS XML retrieved 2026-12-15. Selected abstract and verbatim excerpts from the plain-text rendering. Formatting removed. Figure 2 remains at the publisher.",
+    "manifest_uri": "manifest.json"
+  },
+  "objects": [
+    {
+      "name": "abstract",
+      "type": "Content",
+      "description": "Abstract",
+      "addressing_method": "Use #abstract for the entire excerpt.",
+      "groundable": true,
+      "excerpt": "Poly (ADP-ribose) polymerase (PARP) inhibitors are effective in cells with homologous recombination (HR) deficiency, including BRCA1/2 mutation. However, PARP inhibitors remain a therapeutic challenge in breast and ovarian cancer due to inevitably acquired resistance in most cases. Therefore, strategies to overcome PARP inhibitor resistance are unmet clinical need. SRY-box transcription factor 5 (SOX5) plays a crucial role in development of various cancers but the role of SOX5 in PARP inhibitor resistance is poorly understood. This study identified SOX5 as a potential biomarker associated with PARP inhibitor resistance and addressed potential treatment strategies to overcome PARP inhibitor resistance using the olaparib-resistant preclinical model. We observed that SOX5 was significantly upregulated in olaparib-resistant cells and contributed to PARP inhibitor resistance by upregulating DNA repair pathway genes. Ectopic SOX5 overexpression contributed to PARP inhibitor resistance by suppressing DNA double-strand breaks (DSBs) in BRCA-mutated breast and ovarian cancer. SOX5 small interfering RNA combined with olaparib sensitized olaparib-resistant cells and suppressed the growth of olaparib-resistant xenografts in mice via increased DSBs represented by ɣH2AX formation. Mechanistically, SOX5 directly interacted with yes-associated protein 1 (YAP1) and promoted its nuclear translocation by suppressing the Hippo pathway. YAP1, in association with TEA domain family members (TEAD), upregulated HR-related gene expression and conferred PARP inhibitor resistance. Furthermore, the clinical relevance of SOX5 as a therapeutic target was supported by a significant association between SOX5 overexpression and poor prognosis in ovarian cancer on public mRNA microarray data sets. Therefore, we propose SOX5 as a promising therapeutic target for overcoming PARP inhibitor resistance in BRCA1/2-mutated breast and ovarian cancer."
+    },
+    {
+      "name": "assay",
+      "type": "Content",
+      "description": "Figure 2A–B legend",
+      "addressing_method": "Use #assay for the entire excerpt.",
+      "groundable": true,
+      "excerpt": "Cell viability (MTT) assay of BT-474-OR and SNU-251-OR cells."
+    },
+    {
+      "name": "result",
+      "type": "Content",
+      "description": "Results, sentence reporting Fig. 2A, B.",
+      "addressing_method": "Use #result for the entire excerpt.",
+      "groundable": true,
+      "excerpt": "The combination of olaparib (or talazoparib) and SOX5 siRNA synergistically (CI < 1; Supplementary Fig. S2A–D) suppressed cell proliferation compared to the monotherapy (Fig. 2A, B) in both cell lines."
+    },
+    {
+      "name": "figure2",
+      "type": "Content",
+      "description": "External Figure 2, panels A and B. Unpinned. No figure bytes included.",
+      "groundable": false,
+      "addressing_method": "Use #figure2 for navigation only.",
+      "location": "https://www.nature.com/articles/s41419-025-07660-7/figures/2",
+      "access_method": "Open the publisher page in a browser. If unavailable, consult PMC12022250, Fig. 2. Without access the plots cannot be checked."
+    }
+  ],
+  "relationships": []
+}

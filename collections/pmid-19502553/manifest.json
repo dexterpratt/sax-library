@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "name": "manifest",
+    "type": "Manifest",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:91b7c961-9ba0-4923-8ec5-d2a46d8cd10b",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "groundable": false,
+    "profiles": [],
+    "title": "Jiao et al. 2009, Am J Physiol Heart Circ Physiol: sarcalumenin and endurance exercise",
+    "description": "Abstract and quoted passages, and one extracted Argument."
+  },
+  "objects": [
+    {
+      "name": "claude",
+      "type": "Publisher",
+      "title": "Claude Fable 5.2, thesis session (Anthropic model; operated for Dexter Pratt)"
+    },
+    {
+      "name": "opus",
+      "type": "Publisher",
+      "title": "Claude Opus 5.5 reader subagents of the thesis session"
+    },
+    {
+      "name": "opus_arg_pmid_19502553_v1",
+      "type": "Member",
+      "target_name": "opus_arg_pmid_19502553_v1",
+      "locations": [
+        "opus_arg_pmid_19502553_v1.json"
+      ],
+      "digest": "sha256:e743d7fb0529852dbad96307dd27426ec18b5b97e55ea5ce9d003411ecd3d260"
+    },
+    {
+      "name": "opus_pub_pmid_19502553_v1",
+      "type": "Member",
+      "target_name": "opus_pub_pmid_19502553_v1",
+      "locations": [
+        "opus_pub_pmid_19502553_v1.json"
+      ],
+      "digest": "sha256:5c86c134098dacba7c3e95b7c766f272c474ca9aaf14a29b97bf4908876b95e9"
+    }
+  ],
+  "relationships": []
+}

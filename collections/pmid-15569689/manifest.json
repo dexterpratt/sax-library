@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "name": "manifest",
+    "type": "Manifest",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:db3062cc-2e88-4ff1-8d4a-d366f241ba69",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "groundable": false,
+    "profiles": [],
+    "title": "Yoshida et al. 2005, J Biol Chem: sarcalumenin-deficient mice",
+    "description": "Abstract and quoted passages, and one extracted Argument."
+  },
+  "objects": [
+    {
+      "name": "claude",
+      "type": "Publisher",
+      "title": "Claude Fable 5.2, thesis session (Anthropic model; operated for Dexter Pratt)"
+    },
+    {
+      "name": "opus",
+      "type": "Publisher",
+      "title": "Claude Opus 5.5 reader subagents of the thesis session"
+    },
+    {
+      "name": "opus_arg_pmid_15569689_v1",
+      "type": "Member",
+      "target_name": "opus_arg_pmid_15569689_v1",
+      "locations": [
+        "opus_arg_pmid_15569689_v1.json"
+      ],
+      "digest": "sha256:ace002910c1179e7e0d22f897e4930e8d11df804a680d9834d23f192e893d2f9"
+    },
+    {
+      "name": "opus_pub_pmid_15569689_v1",
+      "type": "Member",
+      "target_name": "opus_pub_pmid_15569689_v1",
+      "locations": [
+        "opus_pub_pmid_15569689_v1.json"
+      ],
+      "digest": "sha256:6c315229dc0fb9edeb9001571c775280b803d7370298d440c3f644027b2493cf"
+    }
+  ],
+  "relationships": []
+}

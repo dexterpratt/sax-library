@@ -1,0 +1,227 @@
+{
+  "artifact": {
+    "name": "claude_arg_conjecture_281_v1",
+    "type": "Argument",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:9be48f6e-facd-48a0-a7a9-104d92d2894e",
+    "manifest_uri": "manifest.json",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "title": "The case that a common SRL frameshift reduces and shortens long-form sarcalumenin (extracted)",
+    "authors": [
+      "Anthropic molecular biology team and Claude agents (no individual authors named on the page)"
+    ],
+    "extracted_from": "@claude_pub_conjecture_281_v1",
+    "primary_claim": "C0",
+    "purpose": "To put forward, for experimental test, that a common frameshift alters a gene's mix of proteins without inactivating the gene. The authors offer it as a conjecture, not a finding.",
+    "verdict": "The authors hold the claim worth testing experimentally: reference homozygotes \"may thus produce less long-form sarcalumenin in heart and skeletal muscle, and most of this protein would be shortened\". They do not claim it is established.",
+    "rationale": "The reference allele is frameshifted and common; it yields less long-form mRNA and mostly a frame-restoring shorter transcript; and a long-form peptide is lower in plasma. Limits the authors state: protein loss is predicted, not measured in tissue; linked variants are not excluded; affinity assays disagree in direction.",
+    "extraction_method": "Extracted by claude (Claude Fable 5.2) from the whole page text. The division into C1-C5 follows the page's four evidence sections; The sentence that the deficit \"could underlie\" the QRS association is a consequence drawn from the primary Claim, which an Argument cannot hold beside it (ARG-4); it is extracted separately as claude_arg_conjecture_281_cardiac_v1. The Assumptions A2-A4 render limitations the authors state themselves; their wording as premises is the extractor's. Revised 2026-12-18 after review by Codex: the first version missed that the page's methods list tissue peptide data and atrial association results (now in A2), and attached the \"13-20 linked variants\" caveat to the mRNA Claim, where the page's own caveat is the missense marker (A3). The follow-up proposals (calcium pump under load; guanine runs and splice choice) were left out (partial extraction)."
+  },
+  "objects": [
+    {
+      "name": "C0",
+      "type": "Claim",
+      "statement": "People with two copies of the common SRL reference allele may produce less long-form sarcalumenin in heart and skeletal muscle, and most of that protein would be a shortened version.",
+      "scope": "Humans homozygous for the reference allele at rs58255304; heart and skeletal muscle. Stated as a conjecture: mRNA evidence is direct, protein evidence in tissue is not reported."
+    },
+    {
+      "name": "C1",
+      "type": "Claim",
+      "statement": "The human reference allele of SRL is frameshifted in the exon unique to the long form, and a natural one-base deletion (rs58255304) restores the reading frame; the deletion allele appears ancestral.",
+      "scope": "GRCh38; GENCODE 44 transcript models; comparison with 126 nonhuman primate species, mouse and rabbit."
+    },
+    {
+      "name": "C2",
+      "type": "Claim",
+      "statement": "The frameshifted reference allele is common: 22.8% of gnomAD genomes carry two copies, with wide variation by genetic ancestry.",
+      "scope": "gnomAD v4.1.1 genomes (75,984 participants) and exomes; percentages reflect each dataset's ancestry mix."
+    },
+    {
+      "name": "C3",
+      "type": "Claim",
+      "statement": "The reference allele yields less long-form mRNA than the deletion allele in heart and skeletal muscle.",
+      "scope": "Human left ventricle and skeletal muscle RNA-seq; 58 heterozygotes from four public datasets; GTEx."
+    },
+    {
+      "name": "C4",
+      "type": "Claim",
+      "statement": "Most long-form mRNA from the reference allele is spliced at an upstream 5' splice site, which bypasses the frameshift and encodes a shortened, 857-residue protein; this gain does not offset the loss.",
+      "scope": "Adult human heart and skeletal muscle; long-read and short-read RNA-seq."
+    },
+    {
+      "name": "C5",
+      "type": "Claim",
+      "statement": "The reference allele is associated with lower plasma levels of a long-form sarcalumenin peptide.",
+      "scope": "Plasma mass spectrometry, two cohorts (1,187 and 303 participants); association at the linked marker rs9924822."
+    },
+    {
+      "name": "G1",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"Computational translation of the reference allele with the full exon therefore reached a premature stop codon after only 486 residues (Fig.\"",
+      "rationale": "Translating the reference sequence along the annotated exon boundaries ends early, which is what a frameshift in this exon predicts."
+    },
+    {
+      "name": "G2",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"By contrast, the deletion allele (rs58255304), which lacks one of five consecutive guanines, encoded all 932 residues of the long form.\"",
+      "rationale": "Removing the one base restores the full 932-residue reading frame."
+    },
+    {
+      "name": "G3",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"This allele appears to be ancestral, because it has the same number of bases around the variant site as 125 of 126 nonhuman primate species, and the same reading frame as mouse and rabbit.\"",
+      "rationale": "Spacing in other primates and frame in mouse and rabbit match the deletion allele."
+    },
+    {
+      "name": "G4",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"In genomes from the gnomAD database, the reference allele had a frequency of about 45%, which argues against an error in the reference assembly, and 17,298 of 75,984 participants were homozygous for this allele (Fig.\"",
+      "rationale": "Gives the allele frequency and the count of reference homozygotes among genotyped participants."
+    },
+    {
+      "name": "G5",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"The proportion of reference homozygotes varied widely with genetic ancestry, from 6.2% in the African group to 52.3% in the East Asian group (Fig.\"",
+      "rationale": "Gives the range across ancestry groups and agreement with Hardy-Weinberg expectation."
+    },
+    {
+      "name": "G6",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"Across 58 heterozygotes, the reference allele gave only 0.39 times as many reads from the exon as the deletion allele (95% interval 0.35–0.44; Fig.\"",
+      "rationale": "Within heterozygotes both alleles share one cellular environment, so the read ratio isolates the allele's effect.",
+      "criterion": "Control exons shared with the short form show ratios near 1 (1.04-1.08); a similar ratio at the long-form exon would have been inconsistent with the Claim."
+    },
+    {
+      "name": "G7",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"In long-read RNA-seq of adult heart and skeletal muscle, 695 of 759 long-form mRNAs from the reference allele (92%) encoded this version or others of similar length.\"",
+      "rationale": "Counts the long-form molecules from the reference allele that encode the shortened version."
+    },
+    {
+      "name": "G8",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"Conversely, the reference allele gave more mRNA spliced at the upstream site that bypasses the frameshift (665 spliced reads compared with 143; Figs.\"",
+      "rationale": "More upstream-site reads from the reference allele than from the deletion allele: a gain that decay alone does not explain."
+    },
+    {
+      "name": "G9",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"This gain did not offset the loss, however: in skeletal muscle from women, in-frame long-form mRNA made up 6% of SRL mRNA in reference homozygotes, compared with 16% in deletion homozygotes (Fig.\"",
+      "rationale": "In-frame long-form mRNA as a share of SRL mRNA is lower in reference homozygotes than in deletion homozygotes."
+    },
+    {
+      "name": "G10",
+      "type": "Ground",
+      "citation": "@claude_pub_conjecture_281_v1.text#text_span.quote=\"In published mass spectrometry data from plasma, the level of a long-form peptide was 0.47 standard deviations lower per copy of the reference allele of the linked marker rs9924822 (P = 2×10⁻³²), and plasma sarcalumenin was likewise lower with this allele in a second cohort.\"",
+      "rationale": "A peptide of the long form is lower per copy of the reference allele of the linked marker, replicated in a second cohort."
+    },
+    {
+      "name": "A2",
+      "type": "Assumption",
+      "rationale": "Premise: a predicted reading frame predicts the protein made. The authors state the limit themselves: \"A predicted frameshift does not establish protein loss, because cells could restore the frame.\" The page states no result for protein in tissue. Its methods for the fourth evidence section do list tissue data: peptides specific to the full exon compared among ungenotyped donors (44 muscle samples, 12 ventricles), and associations with total sarcalumenin in 75 atria assessed at a 5% false discovery rate. What these showed is not stated in the text."
+    },
+    {
+      "name": "A3",
+      "type": "Assumption",
+      "rationale": "Premise: the frameshift, and not another variant, is responsible for the mRNA difference. The authors state the limit themselves: a tightly linked missense marker (rs9924822) could itself partly explain the decrease, the two variants have nearly identical splicing associations, and whether the frameshift alters splicing is unresolved. (Their \"13-20 tightly linked variants\" caveat is made about the plasma and cardiac associations, not about this.)"
+    },
+    {
+      "name": "A4",
+      "type": "Assumption",
+      "rationale": "Premise: plasma levels of a sarcalumenin peptide reflect its level in muscle. Not argued on the page. The authors note that larger affinity-assay studies found more plasma sarcalumenin, not less, with partly linked alleles, and that any of 13-20 tightly linked variants could underlie the association. The peptide measured (residues 54-74) lies upstream of both splice sites, so it cannot tell the full long form from the shortened one."
+    }
+  ],
+  "relationships": [
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C1"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C2"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C3"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C4"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C5"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C1",
+      "target": "G1"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C1",
+      "target": "G2"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C1",
+      "target": "G3"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C2",
+      "target": "G4"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C2",
+      "target": "G5"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C3",
+      "target": "G6"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C4",
+      "target": "G7"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C4",
+      "target": "G8"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C4",
+      "target": "G9"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C5",
+      "target": "G10"
+    },
+    {
+      "rel": "assumes",
+      "source": "C0",
+      "target": "A2"
+    },
+    {
+      "rel": "assumes",
+      "source": "C3",
+      "target": "A3"
+    },
+    {
+      "rel": "assumes",
+      "source": "C5",
+      "target": "A4"
+    }
+  ]
+}

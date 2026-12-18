@@ -1,0 +1,425 @@
+{
+  "artifact": {
+    "name": "claude_arg_pmid_18006473_v1",
+    "type": "Argument",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:6fd6d281-f3dc-433f-9597-92774a8e1391",
+    "manifest_uri": "manifest.json",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "title": "Shimura et al. 2008: sarcalumenin preserves cardiac function under pressure overload through its interaction with SERCA2a (extracted from the full article)",
+    "authors": [
+      "Shimura M",
+      "Minamisawa S",
+      "Takeshima H",
+      "Jiao Q",
+      "Bai Y",
+      "Umemura S",
+      "Ishikawa Y"
+    ],
+    "extracted_from": "@claude_pub_pmid_18006473_v1",
+    "primary_claim": "C0",
+    "purpose": "The question the article addresses: whether sarcalumenin interacts with SERCA2a and regulates it in the heart, and whether it protects against heart failure induced by pressure overload. The stakes the authors give: impaired Ca2+ re-uptake into the sarcoplasmic reticulum underlies cardiac dysfunction, and the post-transcriptional regulation of SERCA2a was not understood.",
+    "verdict": "The authors conclude that the SAR-SERCA2a interaction plays an important (abstract: essential) role in preserving cardiac function under biomechanical stress such as pressure overload, sarcalumenin stabilising SERCA2a protein and raising its apparent Ca2+ affinity. They add, as possibilities and not as conclusions, that sarcalumenin may be anchored to the longitudinal SR by a weak interaction with SERCA and may act as a sensor of luminal Ca2+.",
+    "rationale": "Two lines meet in C0. In mice, loss of sarcalumenin worsens the outcome of pressure overload (C2, C3) together with a loss of SERCA2 protein without loss of mRNA (C4) and of SR Ca2+ uptake (C5); the authors infer that the loss of SERCA2a activity causes the dysfunction (C9). In cells, sarcalumenin binds SERCA2a (C6), raises its apparent Ca2+ affinity (C7) and lengthens its half-life (C8), which with the protein-without-mRNA result gives the mechanism (C1). The step from C1 and C9 to C0 is the authors' \"Thus\".",
+    "extraction_method": "Read: the whole article, from the publisher's PDF text layer, by claude (Claude Fable 5.2) on 2026-12-18; the figures and tables were read as page images earlier the same day by a Claude Opus 5.5 reader whose extraction was not completed, and its readings of Table 2 and of the figure legends are used here after checking against the text layer. This replaces the abstract-only extraction by opus. Claims C0 and C1 render the authors' conclusion; C2 to C8 render results; C9 is the authors' inference in the Discussion. Structure is the extractor's assembly from the authors' connectives (\"Thus\", \"Taken together\", \"Because we found\"). Left out, as motivation (decision of 2026-12-18): the finding that sarcalumenin protein is lower in three models of hypertrophy (TAC -14%, Ras transgenic -24%, monocrotaline right ventricle -17%, n = 4), which the article uses to motivate the TAC experiment and, in the Discussion, to suggest that loss of sarcalumenin precedes loss of SERCA in disease; nothing in the conclusion depends on it. Also left out: the comparison with calsequestrin and the ryanodine receptor, and the phospholamban results (lower in knockout at baseline, unchanged by TAC), which the authors report without using. Gaps and inconsistencies noted by the extractor, not by the authors: (1) the abstract says TAC lowered SERCA2a protein \"but not mRNA\" in knockout hearts; mRNA is shown only at baseline. (2) The 46% in the uptake result does not match its own numbers (Ground on C5). (3) The mortality percentages do not match the group sizes of Table 1 (Ground on C2). (4) No test is given for the half-life difference. (5) The article never mentions that sarcalumenin has a long and a short form; no blot carries size markers; the antibodies are in a supplement not obtained. (6) No electrocardiographic measurement is reported. ARG-21: Assumptions A1 and A2 are the extractor's and are marked. GRD-6: a criterion is given on two Grounds where the article itself states the control that could have failed."
+  },
+  "objects": [
+    {
+      "name": "C0",
+      "type": "Claim",
+      "label": "Primary: the SAR-SERCA2a interaction preserves cardiac function under pressure overload",
+      "statement": "The interaction between sarcalumenin (SAR) and SERCA2a plays an essential role in preserving cardiac function under biomechanical stresses such as pressure overload.",
+      "scope": "Heart. Evidence: knockout and wild-type mice 4 weeks after transverse aortic constriction (TAC), and HEK-293T cells expressing mouse SAR and human SERCA2a. The authors state no species limit."
+    },
+    {
+      "name": "G1",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"the SAR-SERCA2a interaction plays an essential role in preserving cardiac function under biomechanical stresses such as pressure overload\"",
+      "rationale": "The conclusion as the abstract states it; the last sentence of the Discussion says \"important\" where the abstract says \"essential\"."
+    },
+    {
+      "name": "A1",
+      "type": "Assumption",
+      "rationale": "[Extractor note] Premise: the knockout hearts contain no sarcalumenin of either form. The paper identifies the line only by citing its reference 11 (Yoshida et al. 2005, in this collection as opus_pub_pmid_15569689_v1) and shows no blot of sarcalumenin in knockout tissue. ARG-21: every in-vivo Claim here needs it. No Ground: the authors do not say what in reference 11 they rely on (GRD-7)."
+    },
+    {
+      "name": "C1",
+      "type": "Claim",
+      "label": "SAR interacts with SERCA2a, stabilises it and raises its apparent Ca2+ affinity",
+      "statement": "Sarcalumenin functionally interacts with SERCA2a: it stabilises SERCA2a protein and modulates the apparent Ca2+ affinity and Ca2+ transport activity of SERCA2a.",
+      "scope": "Stated for the cardiac sarcoplasmic reticulum. Binding is shown in transfected HEK-293T cells and in mouse left ventricle; affinity and half-life only in HEK-293T cells. Stated by the authors as what the findings \"suggest\"."
+    },
+    {
+      "name": "G2",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"SAR functionally interacts with SERCA2a to stabilize SERCA2a protein and modulates the apparent Ca2+ affinity as well as the Ca2+ transport activity of SERCA2a\"",
+      "rationale": "The authors' concluding sentence."
+    },
+    {
+      "name": "A2",
+      "type": "Assumption",
+      "rationale": "[Extractor note] Premise: what sarcalumenin does to human SERCA2a in the endoplasmic reticulum of a kidney cell line, at a 1:3 plasmid ratio, it also does to SERCA2a in cardiac sarcoplasmic reticulum. ARG-21: the conclusion about the heart needs it for affinity and half-life; the authors do not discuss it."
+    },
+    {
+      "name": "C2",
+      "type": "Claim",
+      "label": "Higher mortality after TAC in knockout mice",
+      "statement": "Four weeks after transverse aortic constriction, half of the knockout mice had died against about a fifth of wild-type mice, under a similar pressure load.",
+      "scope": "Mice: sarcalumenin-knockout (SAR-KO) and C57BL/6J wild-type, 20-24 weeks old; 10 knockout and 11 wild-type mice operated; 4 and 8 survivors analysed. No statistical test of survival is reported."
+    },
+    {
+      "name": "G3",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"4 weeks after TAC, 50% of SAR-KO mice died, whereas only ~20% of WT\"",
+      "rationale": "The mortality figures. Table 1 gives 10 knockout and 11 wild-type mice prepared for TAC and 4 and 8 in the haemodynamic analysis, which is 60% and 27% not analysed; the paper does not reconcile these with 50% and 20%."
+    },
+    {
+      "name": "G4",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"the pressure gradient between the ascending and descending aortas was similar in survivors of both mutant and control groups\"",
+      "rationale": "The pressure gradient across the constriction was similar in survivors (Table 2: 47.4 ± 4.6 against 55.2 ± 4.2 mmHg), so the knockout mice were not loaded more.",
+      "criterion": "A larger gradient in knockout survivors would have explained their mortality by a tighter constriction. Measured in survivors only."
+    },
+    {
+      "name": "C3",
+      "type": "Claim",
+      "label": "Cardiac function falls further after TAC in knockout mice, from a lower baseline",
+      "statement": "Transverse aortic constriction lowers systolic and diastolic function more in knockout than in wild-type mice (fractional shortening -30% against -12%; dP/dt max -50% against -14%, each relative to sham mice of the same genotype), although the degree of hypertrophy is similar; sham knockout mice already have lower function than sham wild-type mice.",
+      "scope": "Mice: sarcalumenin-knockout (SAR-KO) and C57BL/6J wild-type, 20-24 weeks old; echocardiography and haemodynamics in sedated survivors 4 weeks after surgery; n = 6 sham per genotype, 8 wild-type and 4 knockout after TAC."
+    },
+    {
+      "name": "G5",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"was decreased by 30% after TAC, when compared with sham-operated SAR-KO mice (Figure 3A), whereas WT mice showed only 12% decrease\"",
+      "rationale": "Fractional shortening, normalised to sham of each genotype (Fig. 3A)."
+    },
+    {
+      "name": "G6",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"was decreased by 50% after TAC (Figure 3C), though it was decreased by only 14% in WT mice\"",
+      "rationale": "dP/dt max, likewise (Fig. 3C)."
+    },
+    {
+      "name": "G7",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"Data are mean ± SEM. *P < 0.05 vs. sham, †P < 0.05 vs. WT.\"",
+      "rationale": "Table 2, absolute values (the table is not held; values read from it). Sham knockout against sham wild type, marked as different: fractional shortening 31.8 against 35.5%; dP/dt max 6836 against 9391 mmHg/s; tau 7.5 against 6.0 ms. Heart rate 445 ± 10 against 460 ± 7 beats/min, not marked. After TAC: fractional shortening 22.9 against 31.1%; left-ventricular weight 149.0 against 168.8 mg, both raised and not marked as different from each other. No electrocardiogram is reported."
+    },
+    {
+      "name": "C4",
+      "type": "Claim",
+      "label": "SERCA2 protein is lower in knockout hearts without a change in mRNA, and falls further after TAC",
+      "statement": "In knockout ventricle SERCA2 protein, but not its mRNA, is lower than in wild type at baseline; after TAC SERCA2 protein falls further in knockout ventricle and is unchanged in wild type.",
+      "scope": "Mice: sarcalumenin-knockout (SAR-KO) and C57BL/6J wild-type, 20-24 weeks old; ventricular muscle; immunoblot n = 4-5 per group; mRNA by northern blot at baseline only."
+    },
+    {
+      "name": "G8",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"protein, but not mRNA, was significantly downregulated in the ventricular muscles of SAR-KO mice at basal level\"",
+      "rationale": "Baseline protein and mRNA (Fig. 4A and B). This is the only mRNA measurement in the paper."
+    },
+    {
+      "name": "G9",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"The expression level of SERCA2 protein was further decreased in the ventricular muscles of SAR-KO after TAC, but it remained unchanged in those of WT after TAC\"",
+      "rationale": "After TAC (Fig. 4C and D)."
+    },
+    {
+      "name": "C5",
+      "type": "Claim",
+      "label": "SR Ca2+ uptake is lower in knockout hearts and falls further after TAC",
+      "statement": "The maximum velocity of Ca2+ uptake by cardiac sarcoplasmic reticulum vesicles is lower in knockout than in wild-type ventricle before TAC (14.1 against 20.7 nmol/mg/min) and lower again in knockout ventricle after TAC (9.5 nmol/mg/min).",
+      "scope": "Mice: sarcalumenin-knockout (SAR-KO) and C57BL/6J wild-type, 20-24 weeks old; SR vesicles from ventricle, pCa 5.5; n = 4 per group."
+    },
+    {
+      "name": "G10",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"was significantly lower by 46% in ventricular muscles of SAR-KO (14.1 ± 1.4 nmol/mg/min) than that in those of WT before TAC (20.7 ± 1.4 nmol/mg/min)\"",
+      "rationale": "Baseline values. The text calls the difference 46%; by its own numbers the knockout value is 32% lower than wild type (wild type is 47% higher than knockout)."
+    },
+    {
+      "name": "G11",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"TAC (9.5 ± 1.8 nmol/mg/min)\"",
+      "rationale": "The knockout value after TAC."
+    },
+    {
+      "name": "C6",
+      "type": "Claim",
+      "label": "SAR and SERCA2a co-immunoprecipitate",
+      "statement": "Sarcalumenin and SERCA2a are bound to each other: they co-immunoprecipitate from transfected HEK-293T cells and from mouse left ventricle.",
+      "scope": "HEK-293T cells transfected with full-length mouse SAR cDNA and human SERCA2a cDNA; detergent extracts of wild-type mouse left ventricle. Which form of sarcalumenin the cDNA encodes or the antibody detects is not stated."
+    },
+    {
+      "name": "G12",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"demonstrated that SAR and SERCA2a were physically bound to each other\"",
+      "rationale": "In transfected cells (Fig. 6B)."
+    },
+    {
+      "name": "G13",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"SAR could be co-immunoprecipitated with an anti-SERCA2a antibody, but not with control mouse IgG in LV tissues\"",
+      "rationale": "With the endogenous proteins in left ventricle (Fig. 6C).",
+      "criterion": "Control immunoglobulin brought down no sarcalumenin; a band in the control lane would have made the result uninterpretable."
+    },
+    {
+      "name": "G14",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"Sarcalumenin was not expressed endogenously in HEK-293T cells.\"",
+      "rationale": "The cells have no sarcalumenin of their own, so the signal comes from the transfected construct (Fig. 6 legend)."
+    },
+    {
+      "name": "G15",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"The full-length mouse SAR cDNA was inserted at the BamHI and EcoRV sites of pcDNA-3.1(+)\"",
+      "rationale": "The construct: called full-length; the paper never mentions that the gene has two forms."
+    },
+    {
+      "name": "C7",
+      "type": "Claim",
+      "label": "SAR raises the apparent Ca2+ affinity of SERCA2a uptake, not its maximum rate",
+      "statement": "Co-expression of sarcalumenin lowers the Ca2+ concentration for half-maximal uptake by SERCA2a (K0.5 0.13 against 0.21 µmol/L) and leaves the maximum velocity unchanged.",
+      "scope": "Microsomes of HEK-293T cells expressing human SERCA2a with or without mouse SAR; three independent transfections, assayed in duplicate."
+    },
+    {
+      "name": "G16",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"in the presence of SAR was lower (K0.5 = 0.13 ± 0.01 µmol/L) than that in the absence of SAR (K0.5 = 0.21 ± 0.01 µmol/L)\"",
+      "rationale": "The two K0.5 values (Fig. 7B). The authors call the change slight but significant."
+    },
+    {
+      "name": "G17",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"remained unchanged by SAR-co-expression (Vmax = 45.0 ± 1.1 vs. 43.2 ± 1.2 nmol/mg/min)\"",
+      "rationale": "Maximum velocity unchanged."
+    },
+    {
+      "name": "C8",
+      "type": "Claim",
+      "label": "SAR lengthens the half-life of SERCA2a protein",
+      "statement": "With protein synthesis blocked, the half-life of SERCA2a protein is 2.8 days without sarcalumenin and 4.6 days with it.",
+      "scope": "HEK-293T cells expressing human SERCA2a with or without mouse SAR, cycloheximide from 48 h after transfection; n = 3. The abstract says \"significantly\"; the body and Fig. 8 give no test."
+    },
+    {
+      "name": "G18",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"The half-life of SERCA2a protein was 2.8 ± 0.3 days in the absence of SAR co-expression, whereas it increased to 4.6 ± 0.4 days in the presence of SAR co-expression\"",
+      "rationale": "The two half-lives (Fig. 8)."
+    },
+    {
+      "name": "G19",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"The initial amount of SERCA2a protein expression was not altered by SAR co-expression.\"",
+      "rationale": "The starting amount of SERCA2a did not differ, so the difference is in loss, not in expression."
+    },
+    {
+      "name": "G20",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"Whole cell lysates were subjected to SDS–PAGE and immunoblot analysis. Assays were performed in triplicate.\"",
+      "rationale": "The number of replicates."
+    },
+    {
+      "name": "C9",
+      "type": "Claim",
+      "label": "Loss of SERCA2a activity is the likely cause of the progressive dysfunction",
+      "statement": "The decrease in SERCA2a activity is most likely responsible, at least in part, for the progressive cardiac dysfunction and higher mortality of knockout mice under pressure overload.",
+      "scope": "Knockout mice under TAC. An inference by the authors; no experiment restores SERCA2a in knockout hearts."
+    },
+    {
+      "name": "G21",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"decreased SERCA2a activity was most likely responsible for progressive cardiac dysfunction in SAR-KO mice\"",
+      "rationale": "The inference in the authors' words."
+    },
+    {
+      "name": "G22",
+      "type": "Ground",
+      "citation": "@claude_pub_pmid_18006473_v1.text#text_span.quote=\"studies have demonstrated that SERCA2a activity is a critical determinant for adapting to biomechanical stresses.\"",
+      "rationale": "The authors cite earlier studies (their references 19-21) for the premise that connects SERCA2a activity to adaptation."
+    },
+    {
+      "name": "A3",
+      "type": "Assumption",
+      "rationale": "Premise, stated by the authors on the strength of their references 19-21: SERCA2a activity is a critical determinant of the heart's adaptation to biomechanical stress. Not tested here; the authors do not identify the material in those references (GRD-7), so it is an Assumption."
+    }
+  ],
+  "relationships": [
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C1"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C2"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C0",
+      "target": "C9"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C0",
+      "target": "G1"
+    },
+    {
+      "rel": "assumes",
+      "source": "C0",
+      "target": "A1"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C1",
+      "target": "C4"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C1",
+      "target": "C6"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C1",
+      "target": "C7"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C1",
+      "target": "C8"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C1",
+      "target": "G2"
+    },
+    {
+      "rel": "assumes",
+      "source": "C1",
+      "target": "A2"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C2",
+      "target": "G3"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C2",
+      "target": "G4"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C3",
+      "target": "G5"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C3",
+      "target": "G6"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C3",
+      "target": "G7"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C4",
+      "target": "G8"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C4",
+      "target": "G9"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C5",
+      "target": "G10"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C5",
+      "target": "G11"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C6",
+      "target": "G12"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C6",
+      "target": "G13"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C6",
+      "target": "G14"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C6",
+      "target": "G15"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C7",
+      "target": "G16"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C7",
+      "target": "G17"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C8",
+      "target": "G18"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C8",
+      "target": "G19"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C8",
+      "target": "G20"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C9",
+      "target": "C3"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C9",
+      "target": "C4"
+    },
+    {
+      "rel": "depends_on",
+      "source": "C9",
+      "target": "C5"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C9",
+      "target": "G21"
+    },
+    {
+      "rel": "grounded_by",
+      "source": "C9",
+      "target": "G22"
+    },
+    {
+      "rel": "assumes",
+      "source": "C9",
+      "target": "A3"
+    }
+  ]
+}

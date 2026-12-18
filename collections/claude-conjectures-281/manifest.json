@@ -1,0 +1,49 @@
+{
+  "artifact": {
+    "name": "manifest",
+    "type": "Manifest",
+    "specification_version": "SAL-0.1",
+    "collection_id": "urn:uuid:9be48f6e-facd-48a0-a7a9-104d92d2894e",
+    "published_by": "@claude",
+    "created": "2026-12-18T23:57:32Z",
+    "groundable": false,
+    "profiles": [],
+    "title": "Claude Conjectures 281: a common human frameshift may reduce and shorten long-form sarcalumenin",
+    "description": "The conjecture page (https://conjectures.claude.com/genome-gazing/281) as quoted passages, and two Arguments extracted from it."
+  },
+  "objects": [
+    {
+      "name": "claude",
+      "type": "Publisher",
+      "title": "Claude Fable 5.2, thesis session (Anthropic model; operated for Dexter Pratt)"
+    },
+    {
+      "name": "claude_arg_conjecture_281_cardiac_v1",
+      "type": "Member",
+      "target_name": "claude_arg_conjecture_281_cardiac_v1",
+      "locations": [
+        "claude_arg_conjecture_281_cardiac_v1.json"
+      ],
+      "digest": "sha256:836a8fe36501949954a9be9c631dbd9fdd38acd7756c7b91777db11cbecbdc66"
+    },
+    {
+      "name": "claude_arg_conjecture_281_v1",
+      "type": "Member",
+      "target_name": "claude_arg_conjecture_281_v1",
+      "locations": [
+        "claude_arg_conjecture_281_v1.json"
+      ],
+      "digest": "sha256:4da24e169d26383b26b26f403b831a5a9a6aa14e87c595209acda2aa2c0cd5e1"
+    },
+    {
+      "name": "claude_pub_conjecture_281_v1",
+      "type": "Member",
+      "target_name": "claude_pub_conjecture_281_v1",
+      "locations": [
+        "claude_pub_conjecture_281_v1.json"
+      ],
+      "digest": "sha256:d110bf8cb3869df8908f660baf59780bfaf0dea6cd740a49333ae74c8901dab3"
+    }
+  ],
+  "relationships": []
+}
